@@ -1,6 +1,6 @@
 I control my 2 small aquariums (one 40 gal fresh, one 15 gal nano reef) with a combination of Home Assistant (which also takes care of my apartment) and Reef-Pi. If you havn’t looked into [Reef-pi](https://reef-pi.github.io) please do [reef-pi.github.io](https://reef-pi.github.io) - the development has come a long way in the past year. It’s pretty easy to add temp and relays and everything is published via API, which is easy for a remote Home Assistant installation to pick up.
 
-I wanted the tanks to mirror specific locations as much as possible. For example, I’m querying various sites to get daily water temp data.
+I wanted the tanks to mirror specific locations as much as possible. For example, I’m querying various sites to get daily water temp, tide, and weather data.
  
 Through automations on the reef tank:
 * Water temperature changes daily accordingly, dropping to lower averages at night, and higher at midday depending on the data coming from a reef in Bali. 
