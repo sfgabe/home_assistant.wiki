@@ -20,6 +20,7 @@ Improvement has become a never-ending project but I think it’s pretty cool so 
 * [Reef2Reef: Reef-pi Build Thread](https://www.reef2reef.com/threads/reef-pi-an-opensource-reef-tank-controller-based-on-raspberry-pi.289256)
 * [Thingiverse Reef-pi Group](https://www.thingiverse.com/groups/reef-pi) for some 3D printed components
 * [MotionEye](https://github.com/ccrisan/motioneye/) for external video feeds of the tanks
+* [Twitter @Octo_Cam_Bot](https://twitter.com/Octo_Cam_Bot)
 
 ![Amazon Biotope Tab](https://raw.githubusercontent.com/sfgabe/home_assistant/master/ha_amazon.jpeg)
 
