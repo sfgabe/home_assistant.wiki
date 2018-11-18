@@ -4,4 +4,10 @@ I wanted the tanks to mirror specific locations as much as possible. For example
 
 Improvement has become a never-ending project but I think it’s pretty cool so I wanted to share.
 
+**Some other resources for aquarium control:**
+* [Home Assistant Community: Going to next level of Aquarium Automation](https://community.home-assistant.io/t/going-to-next-level-of-aquarium-automation-whos-with-me/18486/242)
+* [Reef-pi](https://reef-pi.github.io)
+* [Reef2Reef:Reef-pi Build Thread](https://www.reef2reef.com/threads/reef-pi-an-opensource-reef-tank-controller-based-on-raspberry-pi.289256)
+
+
 
