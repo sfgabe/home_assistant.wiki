@@ -7,11 +7,12 @@ You can read about the hardware details of the Reef-pi controller [on Thingivers
 Improvement has become a never-ending project but I think it’s pretty cool so I wanted to share. Will update this repository as I can.
 
 **Some other resources for aquarium control:**
-* [Home Assistant Community: Going to next level of Aquarium Automation](https://community.home-assistant.io/t/going-to-next-level-of-aquarium-automation-whos-with-me/18486/242)
-* [Reef-pi](https://reef-pi.github.io)
-* [Reef2Reef:Reef-pi Build Thread](https://www.reef2reef.com/threads/reef-pi-an-opensource-reef-tank-controller-based-on-raspberry-pi.289256)
-* [Thingiverse Reef-pi Group](https://www.thingiverse.com/groups/reef-pi)
-* I'm using [MotionEye](https://github.com/ccrisan/motioneye/) for several video feeds of the tanks
+* [Home Assistant Community Thread on Aquarium Control](https://community.home-assistant.io/t/going-to-next-level-of-aquarium-automation-whos-with-me/18486/242)
+* [Reef-pi on Github](https://reef-pi.github.io)
+* [Reef-pi tutorials on Adafruit](https://learn.adafruit.com/reef-pi-installation-and-configuration/introduction)
+* [Reef2Reef: Reef-pi Build Thread](https://www.reef2reef.com/threads/reef-pi-an-opensource-reef-tank-controller-based-on-raspberry-pi.289256)
+* [Thingiverse Reef-pi Group](https://www.thingiverse.com/groups/reef-pi) for some 3D printed components
+* [MotionEye](https://github.com/ccrisan/motioneye/) for external video feeds of the tanks
 
 ![Amazon Biotope Tab](https://raw.githubusercontent.com/sfgabe/home_assistant/master/ha_amazon.jpeg)
 
