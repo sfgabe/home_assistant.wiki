@@ -25,4 +25,9 @@ Improvement has become a never-ending project but I think it’s pretty cool so 
 
 ![Amazon Biotope Tab](https://raw.githubusercontent.com/sfgabe/home_assistant/master/ha_amazon.jpeg)
 
-![Bali Biotope Tab](https://raw.githubusercontent.com/sfgabe/home_assistant/master/ha_bali.png)
+## Updates:
+### February 2019
+* I've switched the feeder to a continuous rotation auger type [on Thingiverse here](https://www.thingiverse.com/thing:301532). The barrel type was pulling in too much moisture and getting gunked up. The python script for running it off of a pi is "fishfeeder360.py" in [my scripts repository](https://github.com/sfgabe/custom_scripts) 
+* There is an auto top off timer that switches one of the reef-pi pumps to a 10 minute "diurnal light" cycle, this is a bit of a hack until reef-pi has a more integrated approach to scheduling short time periods on a PWM circuit (currently, minimum is 2 hours). With ramp up time it amounts to about 8 minutes of top off every night. Home Assistant sends this schedule nightly via an API call in automations.yaml
+* There is a pump that cycles water from a small sump, Home Assistant runs this every three minutes until Reef-pi sees the float switch go Low (usually about a minute), then it has time to fill again.
+* The Amazon Tank is now combined with a aquaponic system [as seen here on Thingiverse](https://www.thingiverse.com/thing:3356584). The lightswitch and plant_waterer scripts in [my scripts repository](https://github.com/sfgabe/custom_scripts) are triggered by a Home assistant automation. This also allows for gradual water changes.
