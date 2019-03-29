@@ -24,6 +24,7 @@ Improvement has become a never-ending project but I think it’s pretty cool so 
 * [Twitter @Octo_Cam_Bot](https://twitter.com/Octo_Cam_Bot)
 
 ![Amazon Biotope Tab](https://raw.githubusercontent.com/sfgabe/home_assistant/master/ha_amazon.jpeg)
+![Bali Biotope Tab](https://raw.githubusercontent.com/sfgabe/home_assistant/master/ha_bali.png)
 
 ## Updates:
 ### February 2019
