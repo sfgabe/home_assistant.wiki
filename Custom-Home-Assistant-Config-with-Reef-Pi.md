@@ -23,7 +23,7 @@ Improvement has become a never-ending project but I think it’s pretty cool so 
 * [MotionEye](https://github.com/ccrisan/motioneye/) for external video feeds of the tanks
 * [Twitter @Octo_Cam_Bot](https://twitter.com/Octo_Cam_Bot)
 
-![Bali Biotope Tab](https://raw.githubusercontent.com/sfgabe/home_assistant/master/reef-UI-homeassistant.png)
+![Bali Biotope Tab](https://www.reef2reef.com/attachments/reef-ui-homeassistant-png.1083732/)
 --
 ![Amazon Biotope Tab](https://raw.githubusercontent.com/sfgabe/home_assistant/master/ha_amazon.jpeg)
 
