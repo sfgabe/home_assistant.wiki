@@ -33,3 +33,12 @@ Improvement has become a never-ending project but I think it’s pretty cool so 
 * There is an auto top off timer that switches one of the reef-pi pumps to a 10 minute "diurnal light" cycle, this is a bit of a hack until reef-pi has a more integrated approach to scheduling short time periods on a PWM circuit (currently, minimum is 2 hours). With ramp up time it amounts to about 8 minutes of top off every night. Home Assistant sends this schedule nightly via an API call in automations.yaml
 * There is a pump that cycles water from a small sump, Home Assistant runs this every three minutes until Reef-pi sees the float switch go Low (usually about a minute), then it has time to fill again.
 * The Amazon Tank is now combined with a aquaponic system [as seen here on Thingiverse](https://www.thingiverse.com/thing:3356584). The lightswitch and plant_waterer scripts in [my scripts repository](https://github.com/sfgabe/custom_scripts) are triggered by a Home assistant automation. This also allows for gradual water changes.
+
+![Bali Tank](https://www.reef2reef.com/attachments/img_20190526_153224-jpg.1083623/)
+
+### May 2019
+The reef-pi build has been chugging along pretty effortlessly since the last posts, and I've added an orchid dottyback, some inverts and frags. Here's some pics of the full setup.
+
+I also added a pan-tilt camera with a raspberry pi running motioneyeos, that's the black box hanging off the top right corner in the pics. [You can find more about motioneyesos here](https://github.com/ccrisan/motioneyeos/wiki), and [find my action button scripts here](https://github.com/sfgabe/custom_scripts/tree/master/motioneye_scripts/pan-tilt). I'm not super thrilled with the lag on the image refresh, but not sure if there are a lot of better options.
+
+One glitch I did find about running reef-pi (or any pi) in this environment, is that the magnets that so often are securing pumps, etc. in the right place through the glass are wreaking havoc on the wifi connection. I installed a shelf on the back so I could hide the reef-pi box out of the way but whenever I put it there I couldn't connect to it (it was still running as a standalone controller, but the broadcast to web UI was very weak). I'm working on getting a wired cat6 connection to that corner so I can tuck it all out of sight and still have a solid connection.
